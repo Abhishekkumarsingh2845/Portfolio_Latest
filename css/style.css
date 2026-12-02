@@ -1104,3 +1104,121 @@ section {
     padding-right: 20px 15px;
   }
 }
+
+/*--------------------------------------------------------------
+# Skill Categories & Project Cards
+--------------------------------------------------------------*/
+.skill-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  height: 100%;
+  box-shadow: 0 2px 12px rgba(5, 13, 24, 0.06);
+  border-top: 3px solid #149ddd;
+}
+
+.skill-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #050d18;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skill-card h4 i {
+  color: #149ddd;
+  font-size: 18px;
+}
+
+.skill-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skill-badge {
+  display: inline-block;
+  background: #eef5fc;
+  color: #173b6c;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  height: 100%;
+  box-shadow: 0 4px 16px rgba(5, 13, 24, 0.07);
+  border-left: 4px solid #149ddd;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-card h4 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #050d18;
+  margin-bottom: 4px;
+}
+
+.project-card .project-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #149ddd;
+  margin-bottom: 12px;
+}
+
+.project-card p {
+  font-size: 14.5px;
+  color: #444;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.tech-badge {
+  font-size: 12px;
+  background: #f1f6fb;
+  color: #050d18;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.store-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: #149ddd;
+  background: #e8f5fd;
+  padding: 4px 10px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.resume .resume-meta {
+  font-size: 13.5px;
+  color: #666;
+  margin-bottom: 8px;
+}
